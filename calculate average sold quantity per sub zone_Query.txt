@@ -1,0 +1,8 @@
+select 
+    T1.customer_code,
+    T1.sub_zone,
+    avg(T2.sold_quantity) as Avg_sold
+from dim_customer T1
+join fact_sales_monthly T2
+on T1.customer_code=T2.customer_code
+group by customer_code;
