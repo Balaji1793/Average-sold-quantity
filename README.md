@@ -1,2 +1,2 @@
 # Average-sold-quantity
-Join customer with fact_sales_monthly on customer_code, then group by customer to apply AVG(sold_quantity).
+This project analyzes customer purchasing behavior by joining the customer table with the fact_sales_monthly table using the customer_code key. After combining both datasets, the data is grouped by each customer to calculate the average sold quantity, providing a clear view of their buying patterns over time. The output includes the customer code, sub-zone, and their average sold quantity, enabling deeper insights into customer demand trends. These insights help businesses optimize inventory planning, improve forecasting accuracy, and strengthen data-driven decision-making.
